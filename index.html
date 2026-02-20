@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project Manager Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2>🚀 PM Dashboard</h2>
+      <ul>
+        <li class="active">Dashboard</li>
+        <li>Projects</li>
+        <li>Tasks</li>
+        <li>Team</li>
+        <li>Reports</li>
+      </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main">
+
+      <!-- Topbar -->
+      <div class="topbar">
+        <h1>Welcome, Sharath 👋</h1>
+        <button onclick="addProject()">+ Add Project</button>
+      </div>
+
+      <!-- Stats Cards -->
+      <div class="stats">
+        <div class="card">
+          <h3 id="totalProjects">0</h3>
+          <p>Total Projects</p>
+        </div>
+        <div class="card">
+          <h3 id="totalTasks">0</h3>
+          <p>Total Tasks</p>
+        </div>
+        <div class="card">
+          <h3 id="completedTasks">0</h3>
+          <p>Completed Tasks</p>
+        </div>
+      </div>
+
+      <!-- Projects Section -->
+      <div class="projects">
+        <h2>Projects</h2>
+        <div id="projectList" class="project-list"></div>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
